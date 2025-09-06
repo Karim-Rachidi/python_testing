@@ -1,0 +1,12 @@
+python -m doctest script.py
+
+python unittest test.py
+
+coverage run test.py
+
+coverage report -m
+
+coverage html 
+
+python -m http.server
+
